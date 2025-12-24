@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Material | TeachersEd</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Upload JUPEB Material</h1>
+    <p>PDFs only — Physics, Chemistry, Mathematics</p>
+    <div class="buttons">
+      <a href="index.html" class="btn outline">Home</a>
+      <a href="materials.html" class="btn">Browse Materials</a>
+    </div>
+  </header>
+
+  <section class="subjects">
+    <h2>Upload Form (Coming Next)</h2>
+    <p>This page will allow users to upload PDFs.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 TeachersEd Library</p>
+  </footer>
+
+</body>
+</html>
