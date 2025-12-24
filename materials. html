@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Materials | TeachersEd</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>JUPEB Materials</h1>
+    <p>Browse Physics, Chemistry & Mathematics</p>
+    <div class="buttons">
+      <a href="index.html" class="btn outline">Home</a>
+      <a href="upload.html" class="btn">Upload Material</a>
+    </div>
+  </header>
+
+  <section class="subjects">
+    <h2>Available Subjects</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Physics</h3>
+        <p>No materials yet</p>
+      </div>
+
+      <div class="card">
+        <h3>Chemistry</h3>
+        <p>No materials yet</p>
+      </div>
+
+      <div class="card">
+        <h3>Mathematics</h3>
+        <p>No materials yet</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 TeachersEd Library</p>
+  </footer>
+
+</body>
+</html>
